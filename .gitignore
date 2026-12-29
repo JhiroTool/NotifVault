@@ -1,0 +1,55 @@
+# OSX
+#
+.DS_Store
+
+# Expo / Metro / build
+.expo/
+dist/
+assets/ios/
+
+# Node
+node_modules/
+package-lock.json
+
+# Android generated
+android/.git/
+android/app/build/
+android/.gradle/
+
+# Secrets
+.env
+.env.*
+*.jks
+*.p12
+*.key
+
+build/
+.idea
+.gradle
+local.properties
+*.iml
+*.hprof
+.cxx/
+*.keystore
+!debug.keystore
+.kotlin/
+
+npm-debug.log
+yarn-error.log
+
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots/**/*.png
+**/fastlane/test_output
+
+*.jsbundle
+**/Pods/
+/vendor/bundle/
+.metro-health-check*
+/coverage
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
